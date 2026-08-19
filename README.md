@@ -85,17 +85,6 @@ The app runs at `http://localhost:8501`. Enter an email subject and message, the
 python test_prediction.py
 ```
 
-### Docker Deployment
-
-A prebuilt image is available on Docker Hub — no local build required:
-
-```bash
-docker pull riteshimage/spam-detection-app:latest
-docker run -p 8501:8501 riteshimage/spam-detection-app:latest
-```
-
-Then open `http://localhost:8501` in your browser.
-
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.

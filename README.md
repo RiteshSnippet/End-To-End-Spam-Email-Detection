@@ -62,8 +62,8 @@ The service returns a classification (Spam or Ham) along with a confidence score
 ### Installation
 
 ```bash
-git clone https://github.com/RiteshSnippet/End-to-End-Spam-Email-Detection.git
-cd End-to-End-Spam-Email-Detection
+git clone https://github.com/RiteshSnippet/Spam-Email-Detection.git
+cd Spam-Email-Detection
 
 python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
